@@ -13,9 +13,9 @@
   <rect x="2" y="2" width="676" height="122" rx="12" fill="url(#cardBg)" stroke="url(#accentBorder)" stroke-width="2"/>
   <rect x="2" y="2" width="6" height="122" rx="3" fill="url(#accentBorder)"/>
   <text x="28" y="42" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#7dcfff">
-    <tspan x="28" dy="0"><tspan fill="#7aa2f7" font-weight="700">Q. </tspan>How did you make your friend rage?</tspan>
+    <tspan x="28" dy="0"><tspan fill="#7aa2f7" font-weight="700">Q. </tspan>Why is Linux safe?</tspan>
   </text>
   <text x="28" y="78" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#bb9af7">
-    <tspan x="28" dy="0"><tspan fill="#9ece6a" font-weight="700">A. </tspan>I implemented a greek question mark in his JavaScript code.</tspan>
+    <tspan x="28" dy="0"><tspan fill="#9ece6a" font-weight="700">A. </tspan>Hackers peak through Windows only.</tspan>
   </text>
 </svg>
