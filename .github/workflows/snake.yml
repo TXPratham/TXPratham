@@ -1,4 +1,4 @@
-name: Generate Pac-Man Contribution Graph
+name: Generate Snake Contribution Graph
 
 on:
   schedule:
@@ -8,6 +8,9 @@ on:
   push:
     branches:
       - main
+    paths-ignore:
+      - "profile-3d-contrib/**"
+      - "assets/dev-joke.svg"
 
 permissions:
   contents: write
@@ -17,12 +20,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
-
-      - name: Generate pacman-contribution-graph.svg
-        uses: abozanona/pacman-contribution-graph@main
+      - name: Generate github-snake.svg
+        uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4

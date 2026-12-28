@@ -5,6 +5,12 @@ on:
     # Runs every day at 18:00 UTC
     - cron: "0 18 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "profile-3d-contrib/**"
+      - "assets/dev-joke.svg"
 
 permissions:
   contents: write
@@ -23,9 +29,10 @@ jobs:
 
       - name: Commit & Push
         run: |
-          git config user.name github-actions
-          git config user.email github-actions@github.com
-          git add -A .
-          if git commit -m "chore: update 3D contribution graph"; then
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-3d-contrib
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update 3D contribution graph"
             git push
           fi

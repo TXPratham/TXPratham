@@ -1,0 +1,40 @@
+name: Update Dev Joke Card
+
+on:
+  schedule:
+    # Runs every 6 hours
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/update_joke.py"
+      - ".github/workflows/dev-joke.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-joke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate Tokyo Night Dev Joke SVG
+        run: python scripts/update_joke.py
+
+      - name: Commit & Push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/dev-joke.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh dev joke card"
+            git push
+          fi
