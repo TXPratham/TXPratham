@@ -77,6 +77,28 @@ currently:
 
 ---
 
+## 🚀 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/TXPratham/Roboscape">
+    <img width="48%" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=TXPratham&repo=Roboscape&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" alt="Roboscape" />
+  </a>
+  <a href="https://github.com/TXPratham/UniGov">
+    <img width="48%" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=TXPratham&repo=UniGov&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" alt="UniGov" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/TXPratham/SERI_FUSION">
+    <img width="48%" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=TXPratham&repo=SERI_FUSION&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" alt="SERI_FUSION" />
+  </a>
+  <a href="https://github.com/TXPratham/FACE-2.0">
+    <img width="48%" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=TXPratham&repo=FACE-2.0&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" alt="FACE-2.0" />
+  </a>
+</p>
+
+---
+
 ## 🐍 Contribution Graph
 
 <p align="center">
@@ -101,16 +123,20 @@ currently:
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Stats & Streak
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats-fast.vercel.app/api?username=TXPratham&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=1a1b26&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" alt="TXPratham GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=TXPratham&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5" alt="TXPratham Top Languages" />
+  <img height="175em" src="https://github-readme-stats-fast.vercel.app/api?username=TXPratham&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=1a1b26&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" alt="TXPratham GitHub Stats" />
+  <img height="175em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=TXPratham&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5" alt="TXPratham Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=TXPratham&theme=tokyonight&hide_border=true&background=1a1b26&ring=7aa2f7&fire=bb9af7&currStreakLabel=7dcfff&currStreakNum=ffffff&sideNums=c0caf5&sideLabels=a9b1d6&dates=565f89&stroke=414868" alt="TXPratham GitHub Streak Stats" />
 </p>
 
 ---
 
-## 😂 Random Dev Joke
+## 😂 Daily Byte of Dev Humor
 
 <p align="center">
   <img src="./assets/dev-joke.svg" alt="Random Dev Joke Card" width="680" />
