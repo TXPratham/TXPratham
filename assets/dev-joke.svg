@@ -24,10 +24,10 @@
   <text x="618" y="24" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="10" font-weight="700" fill="#7dcfff">AI BYTE</text>
   <!-- Setup -->
   <text x="28" y="68" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#7dcfff">
-    <tspan x="28" dy="0">I trained a model to predict my sleep schedule.</tspan>
+    <tspan x="28" dy="0">There are only 10 types of people in this world:</tspan>
   </text>
   <!-- Punchline -->
   <text x="28" y="104" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#bb9af7">
-    <tspan x="28" dy="0"><tspan fill="#9ece6a" font-weight="700">&gt; </tspan>It returned NaN and crashed.</tspan>
+    <tspan x="28" dy="0"><tspan fill="#9ece6a" font-weight="700">&gt; </tspan>Those who understand binary, and those who don&#x27;t.</tspan>
   </text>
 </svg>
